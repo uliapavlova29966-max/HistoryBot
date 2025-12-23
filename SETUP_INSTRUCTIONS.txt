@@ -1,0 +1,68 @@
+🤖 TELEGRAM BOT "KONTEKST-MASTER"
+Integration with GigaChat API
+
+=== PROJECT STRUCTURE ===
+
+✅ main.py - Main bot file with all handlers and logic
+✅ .env - Environment variables (TELEGRAM_BOT_TOKEN, GIGACHAT_API_KEY)
+✅ requirements.txt - Python dependencies
+✅ README.md - Full documentation
+
+=== INSTALLATION STEPS ===
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Configure .env file:
+   - TELEGRAM_BOT_TOKEN: Get from @BotFather on Telegram
+   - GIGACHAT_API_KEY: Get from https://developers.sber.ru/docs/ru/gigachat/models
+   - GIGACHAT_AUTH_SCOPE: Use "GIGACHAT_API_PERS"
+
+3. Run the bot:
+   python3 main.py
+
+=== KEY FUNCTIONS ===
+
+✨ get_gigachat_response(prompt, history)
+   - Sends request to GigaChat API
+   - Parameters: prompt (str), history (list, optional)
+   - Returns: response text or None
+
+=== BOT COMMANDS ===
+
+/start - Start the bot and get welcome message
+/help - Get help information (optional)
+
+=== CONVERSATION FLOW ===
+
+1. User sends /start
+2. Bot asks for historical event name
+3. Bot asks which aspect to analyze:
+   - Causes and prerequisites
+   - Consequences and impact
+   - Full analysis
+   - Comparison with other events
+   - Alternative scenarios
+4. Bot provides deep historical analysis via GigaChat
+5. User can ask follow-up questions
+
+=== DEPENDENCIES ===
+
+- aiogram==3.3.0 (Telegram bot framework)
+- httpx==0.25.2 (HTTP client for GigaChat API)
+- python-dotenv==1.0.0 (Environment variables management)
+- aiofiles==23.2.1 (Async file operations)
+
+=== DOCUMENTATION LINKS ===
+
+GigaChat API: https://developers.sber.ru/docs/ru/gigachat/models
+aiogram docs: https://docs.aiogram.dev/
+Telegram Bot API: https://core.telegram.org/bots/api
+
+=== STATUS ===
+
+✓ Syntax validated
+✓ All files created
+✓ Structure complete
+✓ Ready for deployment
+

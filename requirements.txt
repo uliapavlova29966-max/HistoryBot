@@ -1,0 +1,11 @@
+# Telegram Bot Framework
+aiogram==3.3.0
+
+# HTTP Client for API Requests
+httpx==0.25.2
+
+# Environment Variables Management
+python-dotenv==1.0.0
+
+# Async Support
+aiofiles==23.2.1
